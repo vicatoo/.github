@@ -3,10 +3,11 @@
 Public notes on how VICATOO has grown. Newest first.
 
 ## December 2026
-- VICATOO now focuses on hotel apartments and suites for families from the Gulf. Arabic name: فيكاتو.
+- VICATOO focuses on hotel apartments and suites for families from the Gulf. Arabic name: فيكاتو.
 - Installment payments through Tasheel (تسهيل) for customers in Oman.
 - New About, credentials and FAQ content on vicatoo.com, in 20 languages.
 - Official GitHub organization opened: github.com/vicatoo.
+- Luna, our voice concierge, tells you honestly when a room's details do not mention what you asked, and a WhatsApp button sends your question, with the room, hotel and dates already written, to a person on our team.
 
 ## September 2026
 - Live voice AI concierge launched on vicatoo.com (28 September). Visitors can search, open hotels and ask about rooms and prices by voice.

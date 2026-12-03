@@ -14,6 +14,12 @@ Families describe the stay they want in their own words, by voice or text, in an
 
 **Team:** Asem Elbatawy, Founder & CEO · Abdalla Mohamed Aly, Partner & Chief Commercial Officer
 
+**Engineering and open source:**
+
+- [engineering](https://github.com/vicatoo/engineering): how we design VICATOO for families, in English with Arabic summaries
+- [rtl-text-kit](https://github.com/vicatoo/rtl-text-kit): helpers for right-to-left and mixed Arabic/English text (MIT)
+- [gulf-format](https://github.com/vicatoo/gulf-format): Gulf currencies and phone numbers, formatted correctly (MIT)
+
 ---
 
 <div dir="rtl">
